@@ -1,0 +1,78 @@
+.task-details-container {
+  min-height: 100vh;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.task-details-card {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 700px;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.task-heading {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.task-meta {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: white;
+  text-transform: capitalize;
+}
+
+.high {
+  background-color: #ef4444;
+}
+
+.medium {
+  background-color: #f59e0b;
+}
+
+.low {
+  background-color: #10b981;
+}
+
+.status {
+  background-color: #e5e7eb;
+  padding: 6px 12px;
+  border-radius: 20px;
+  text-transform: capitalize;
+}
+
+.description {
+  color: #4b5563;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.deadline {
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.back-btn {
+  border: none;
+  background-color: #6366f1;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,15 @@
+.task-column {
+  background-color: #e5e7eb;
+  padding: 16px;
+  border-radius: 16px;
+  min-height: 500px;
+}
+
+.column-header {
+  margin-bottom: 16px;
+}
+
+.empty-state {
+  text-align: center;
+  color: #6b7280;
+}
